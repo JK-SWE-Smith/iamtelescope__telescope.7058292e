@@ -1,0 +1,12 @@
+backend/static/
+backend/telescope/static/
+backend/telescope/templates/index.html
+**.pyc
+.envrc
+.DS_Store
+.idea
+**.sqlite3
+.venv/
+venv/
+_bmad-output/
+_bmad
